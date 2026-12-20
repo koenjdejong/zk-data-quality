@@ -2,8 +2,10 @@
 
 Artefact for *Auditable Data Quality Proofs for Secure Multi-Party Computation*.
 
+Paper is [Research_Project_Koen_de_Jong.pdf](Research_Project_Koen_de_Jong.pdf).
+
 Three proof systems prove the same data-quality statement over the same synthetic transport-order
-dataset, so their cost can be compared: **UltraHonk** and **Groth16**, **Nova**.
+dataset, so their cost can be compared: **UltraHonk**, **Groth16** and **Nova**.
 
 ## Requirements
 
@@ -19,7 +21,7 @@ cargo build --release
 The project is structured as follows:
 
 - `bench/` contains the measuring code for the three proof systems.
-- `datasets/` contains the rust models for both `groth16` and `nova`.
+- `dataset/` contains the rust models for both `groth16` and `nova`.
 - `groth16/` contains the Groth16 code.
 - `noir/` contains the UltraHonk code.
 - `nova/` contains the Nova code.
