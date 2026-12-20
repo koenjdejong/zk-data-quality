@@ -14,9 +14,10 @@ uv sync
 cargo build --release
 ```
 
-# Structure
+## Structure
 
 The project is structured as follows:
+
 - `bench/` contains the measuring code for the three proof systems.
 - `datasets/` contains the rust models for both `groth16` and `nova`.
 - `groth16/` contains the Groth16 code.
@@ -24,7 +25,6 @@ The project is structured as follows:
 - `nova/` contains the Nova code.
 - `mpc/` contains the MPC side verification in MPyC.
 - `shared/` contains the data generation code.
-
 
 ## License
 

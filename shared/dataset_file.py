@@ -1,7 +1,6 @@
 import json
 from pathlib import Path
 
-from shared.schema import Dataset
 from shared.reference import (
     challenges_for,
     fingerprint,
@@ -11,8 +10,8 @@ from shared.reference import (
     traversals_of,
 )
 from shared.schema import (
-    BN254_SCALAR_FIELD_MODULUS,
     ALLOWED_HUBS,
+    BN254_SCALAR_FIELD_MODULUS,
     COUNT_BITS,
     FIELD_NAMES,
     HUB_BITS,
@@ -24,6 +23,7 @@ from shared.schema import (
     TIME_MAXIMUM,
     TIME_MINIMUM,
     VEHICLE_ID_BITS,
+    Dataset,
     Record,
 )
 

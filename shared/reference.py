@@ -1,10 +1,9 @@
 from hashlib import sha3_256
 
-from shared.schema import Dataset
 from shared.schema import (
     ALLOWED_HUBS,
-    COMPOSITE_SORT_KEYS,
     BN254_SCALAR_FIELD_MODULUS,
+    COMPOSITE_SORT_KEYS,
     FIAT_SHAMIR_DOMAIN,
     FIELDS_PER_RECORD,
     POSITIVE_LOAD_RATIO_DENOMINATOR,
@@ -12,8 +11,10 @@ from shared.schema import (
     SORT_KEYS,
     TIME_MAXIMUM,
     TIME_MINIMUM,
+    Dataset,
     Record,
 )
+
 
 def encode_field_element(value: int) -> bytes:
     return (value % BN254_SCALAR_FIELD_MODULUS).to_bytes(32, "big")

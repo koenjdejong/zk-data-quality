@@ -1,6 +1,6 @@
 import math
+from collections.abc import Callable
 from dataclasses import dataclass, replace
-from typing import Callable
 
 BN254_SCALAR_FIELD_MODULUS = (
     21888242871839275222246405745257275088548364400416034343698204186575808495617
