@@ -2,7 +2,7 @@
 
 Artefact for *Auditable Data Quality Proofs for Secure Multi-Party Computation*.
 
-Paper is [Research_Project_Koen_de_Jong.pdf](Research_Project_Koen_de_Jong.pdf), presentation is
+Paper is [Auditable Data Quality Proofs for Secure Multi-Party Computation.pdf](Research_Project_Koen_de_Jong.pdf), presentation is
 [Research_Project_Presentation.pdf](Research_Project_Presentation.pdf).
 
 Three proof systems prove the same data-quality statement over the same synthetic transport-order
